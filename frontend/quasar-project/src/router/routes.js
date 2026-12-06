@@ -5,7 +5,8 @@ const routes = [
     children: [
       { path: '', component: () => import('@/pages/IndexPage.vue') },
       { path: 'second', component: () => import('@/pages/SecondPage.vue') },
-      { path: 'kviz', component: () => import('@/pages/KvizPage.vue') }
+      { path: 'kviz', component: () => import('@/pages/KvizPage.vue') },
+      { path: 'unos', component: () => import('@/pages/UnosPage.vue') }
     ]
   },
 
